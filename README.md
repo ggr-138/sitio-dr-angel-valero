@@ -22,5 +22,5 @@ Después abre http://localhost:5173
 
 ## Publicación
 El sitio se publica solo con GitHub Pages desde la carpeta `docs/` de la rama `main`:
-https://ggr-138.github.io/sitio-dr-angel-valero/
+https://doctorangelvalero.com/
 Cada cambio que se sube a `main` se publica en uno o dos minutos.
