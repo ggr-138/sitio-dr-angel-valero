@@ -707,18 +707,54 @@ html.intro-on .intro{display:block;position:fixed;inset:0;z-index:1000;backgroun
 .member-badge strong{color:#fff;font-weight:600}
 .awards .award-wide{grid-column:1/-1}
 
-/* Figuras del inicio: libres del texto */
-@media (min-width:1025px){
-  #inicio .t2{top:17%}
-  #inicio .t5{left:92.5%;top:54%}
-  #inicio .t7{left:51%;top:49%}
-}
+/* ===== Inicio con el retrato del doctor de fondo ===== */
+#inicio{background:linear-gradient(90deg,#070c1c 0%,#0e1726 34%,#17222e 62%,#1a2733 100%);align-items:center;padding:110px 0 80px}
+#inicio .glow{left:-320px;right:auto;top:-380px;opacity:.55}
+#inicio .hero-photo{position:absolute;z-index:0;top:72px;right:3vw;width:min(47vw,82svh);aspect-ratio:1080/2048;max-height:calc(100% - 72px);overflow:hidden;
+  -webkit-mask-image:linear-gradient(to right,transparent 0,#000 20%,#000 86%,transparent 100%),linear-gradient(to bottom,transparent 0,#000 1.5%,#000 66%,transparent 100%);
+  mask-image:linear-gradient(to right,transparent 0,#000 20%,#000 86%,transparent 100%),linear-gradient(to bottom,transparent 0,#000 1.5%,#000 66%,transparent 100%);
+  -webkit-mask-composite:source-in;mask-composite:intersect}
+#inicio .hero-photo img{display:block;width:100%;height:auto}
+#inicio .hero-inner{display:block;position:relative;z-index:2}
+#inicio .hero-copy,#inicio .hero-side{max-width:min(600px,48vw)}
+#inicio h1{font-size:clamp(2.9rem,min(6.4vw,11.5svh),6rem);margin-bottom:22px}
+#inicio .hero-side p{color:#c3d0e2;max-width:52ch}
+#inicio .hero-side .member-badge{max-width:52ch;margin-bottom:22px}
+#inicio .t1{left:50.5%;top:15%;width:108px}
+#inicio .t2{left:88%;top:15%;width:120px}
+#inicio .t3{left:49%;top:45%;width:96px}
+#inicio .t4{left:91%;top:62%;width:84px;opacity:.9}
+#inicio .t5{left:47%;top:77%;width:76px;opacity:.75}
+#inicio .t6{left:40%;top:11%;width:56px}
+#inicio .t7{left:80%;top:84%;width:58px}
 @media (max-width:767px){
-  #inicio{padding-top:200px}
-  #inicio .hero-inner{gap:16px}
-  #inicio .t1{left:6%;top:88px;width:84px}
-  #inicio .t2{left:39%;top:94px;width:88px}
-  #inicio .t3{left:73%;top:86px;width:84px}
-  #inicio .t4,#inicio .t5,#inicio .t6{display:none}
+  #inicio{background:linear-gradient(180deg,#17222e 0%,#141e2a 40%,#080d1c 100%);padding:285px 0 70px;align-items:flex-end}
+  #inicio .hero-photo{top:66px;right:0;left:0;width:100%;aspect-ratio:auto;height:430px;max-height:none;
+    -webkit-mask-image:linear-gradient(to bottom,transparent 0,#000 2%,#000 40%,rgba(0,0,0,.3) 62%,transparent 100%);mask-image:linear-gradient(to bottom,transparent 0,#000 2%,#000 40%,rgba(0,0,0,.3) 62%,transparent 100%)}
+  #inicio .eyebrow{flex-wrap:nowrap}
+  #inicio .hero-photo img{width:108%;max-width:none;margin-left:-4%}
+  #inicio .hero-copy,#inicio .hero-side{max-width:none}
+  #inicio .t1{left:4%;top:84px;width:62px}
+  #inicio .t2{left:78%;top:80px;width:66px}
+  #inicio .t3{left:80%;top:196px;width:54px}
+  #inicio .t4{left:3%;top:200px;width:46px}
+  #inicio .t5,#inicio .t6,#inicio .t7{display:none}
 }
-@media (min-width:768px) and (max-width:1024px){#inicio .t4{display:none}}
+@media (min-width:768px) and (max-width:1024px){
+  #inicio .hero-copy,#inicio .hero-side{max-width:44vw}
+  #inicio .btn-row .btn{padding-inline:16px}
+  #inicio .t1{left:37%;top:11%;width:84px}
+  #inicio .t2{left:88%;top:8%;width:76px}
+  #inicio .t6{left:14%;top:12%}
+  #inicio .t3,#inicio .t5{display:none}
+}
+
+/* Sección del doctor: foto con instrumental */
+.profile .profile-photo img{object-position:52% 50%}
+@media (max-width:1024px){.profile .profile-photo{height:auto;max-height:none;aspect-ratio:1/1;max-width:none}.profile .profile-photo img{object-position:50% 20%}.profile .profile-inner{margin-top:-60px}}
+@media (min-width:1025px){
+  .profile{display:grid;grid-template-columns:100%;overflow:clip;align-items:start}
+  .profile .profile-photo,.profile .profile-inner{grid-area:1/1}
+  .profile .profile-photo{position:sticky;top:70px;bottom:auto;width:50vw;height:min(calc(100svh - 70px),62vw);margin-top:-50px}
+  .profile .profile-photo img{object-position:46% 0}
+}
