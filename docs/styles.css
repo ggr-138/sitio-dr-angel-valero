@@ -700,3 +700,25 @@ html.intro-on .intro{display:block;position:fixed;inset:0;z-index:1000;backgroun
 .profile .profile-photo{top:70px}
 .profile .profile-photo img{object-position:50% 0%}
 @media (max-width:1024px){.profile .profile-photo{top:auto;margin-top:70px}.profile .profile-photo img{object-position:50% 0%}}
+
+/* Membresía en sociedad médica */
+.hero-side .member-badge{display:flex;align-items:center;gap:12px;max-width:44ch;margin:0 0 24px;padding:12px 0;border-block:1px solid rgba(255,255,255,.16);font-size:.95rem;line-height:1.4}
+.member-badge .mb-icon{flex:none;color:var(--green-light)}
+.member-badge strong{color:#fff;font-weight:600}
+.awards .award-wide{grid-column:1/-1}
+
+/* Figuras del inicio: libres del texto */
+@media (min-width:1025px){
+  #inicio .t2{top:17%}
+  #inicio .t5{left:92.5%;top:54%}
+  #inicio .t7{left:51%;top:49%}
+}
+@media (max-width:767px){
+  #inicio{padding-top:200px}
+  #inicio .hero-inner{gap:16px}
+  #inicio .t1{left:6%;top:88px;width:84px}
+  #inicio .t2{left:39%;top:94px;width:88px}
+  #inicio .t3{left:73%;top:86px;width:84px}
+  #inicio .t4,#inicio .t5,#inicio .t6{display:none}
+}
+@media (min-width:768px) and (max-width:1024px){#inicio .t4{display:none}}
